@@ -4,8 +4,6 @@ Here are some screenshots of MediaTester in action...
 
 ![](http://www.dougsuniverse.com/MediaTester/images/MediaTester01.png)
 
-![](http://www.dougsuniverse.com/MediaTester/images/MediaTester04.png)
-
 ![](http://www.dougsuniverse.com/MediaTester/images/MediaTester05.png)
 
-![](http://www.dougsuniverse.com/MediaTester/images/MediaTester06.png)
+![](http://www.dougsuniverse.com/MediaTester/images/MediaTester09.png)
