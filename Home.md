@@ -1,4 +1,4 @@
-MediaTester can test any media (SD, microSD, thumb, etc) and verify it stores the expected number of bytes. The testing method is similar to h2testw fake or defective media can be identify much faster by performing quick reads as data is written. If you buy any storage media, you should use MediaTester to verify it or risk losing your data.
+MediaTester can test any media (SD, microSD, thumb, etc) and verify it stores the expected number of bytes. The testing method is similar to h2testw but MediaTester can detect fake or defective media much faster by performing quick reads as data is written. If you buy any storage media, you should use MediaTester to verify it or risk losing your data.
 
 Here are some screenshots of MediaTester in action...
 
